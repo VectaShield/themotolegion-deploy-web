@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-11-28T14:30:49.016Z",
+    "at": "2026-11-28T21:52:44.206Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,14 +25,14 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711820980766739726",
       "date": "2026-11-24",
-      "views": "431",
+      "views": "445",
       "note": "No words left Michigan don’t miss these next year !!! Join ou…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": "696",
+      "views": "709",
       "note": "Freewillridez always on my mind"
     },
     {
@@ -81,7 +81,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704394539674455309",
       "date": "2026-11-04",
-      "views": "2.8K",
+      "views": "2.9K",
       "note": "Random Tuesday in Michigan 😈"
     },
     {
@@ -117,7 +117,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7703264272737963277",
       "date": "2026-11-01",
-      "views": "10.4K",
+      "views": "10.5K",
       "note": "Michigan lets ride one last time this season !!!! Tuesday Nov…"
     },
     {
@@ -194,7 +194,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": "894",
+      "views": "898",
       "note": "New lid who did"
     },
     {
@@ -362,7 +362,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7690236121569119519",
       "date": "2026-09-27",
-      "views": "971",
+      "views": "973",
       "note": "Free will ridez x DTB"
     },
     {
