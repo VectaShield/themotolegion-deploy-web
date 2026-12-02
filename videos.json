@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-02T00:20:53.238Z",
+    "at": "2026-12-02T22:02:03.528Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,14 +25,14 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711820980766739726",
       "date": "2026-11-24",
-      "views": "597",
+      "views": "628",
       "note": "No words left Michigan don’t miss these next year !!! Join ou…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": "920",
+      "views": "997",
       "note": "Freewillridez always on my mind"
     },
     {
@@ -67,7 +67,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704745796700245262",
       "date": "2026-11-05",
-      "views": "1.7K",
+      "views": "1.8K",
       "note": "Imagine living in Michigan, and not being a part of this free…"
     },
     {
@@ -81,7 +81,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704394539674455309",
       "date": "2026-11-04",
-      "views": "3K",
+      "views": "3.1K",
       "note": "Random Tuesday in Michigan 😈"
     },
     {
@@ -136,13 +136,6 @@
     },
     {
       "creator": "freewillridez",
-      "url": "https://www.tiktok.com/@freewillridez/video/7701414634246458637",
-      "date": "2026-10-27",
-      "views": "1.1K",
-      "note": "Give props to bro when he does wild shit"
-    },
-    {
-      "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
       "views": "797",
@@ -150,9 +143,16 @@
     },
     {
       "creator": "freewillridez",
+      "url": "https://www.tiktok.com/@freewillridez/video/7701414634246458637",
+      "date": "2026-10-27",
+      "views": "1.1K",
+      "note": "Give props to bro when he does wild shit"
+    },
+    {
+      "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701079706480725261",
       "date": "2026-10-26",
-      "views": "2K",
+      "views": "2.1K",
       "note": "Freewillridez group ridez Facebook group join it !!!!"
     },
     {
@@ -194,7 +194,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": "913",
+      "views": "915",
       "note": "New lid who did"
     },
     {
@@ -362,7 +362,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7690236121569119519",
       "date": "2026-09-27",
-      "views": "978",
+      "views": "980",
       "note": "Free will ridez x DTB"
     },
     {
@@ -572,7 +572,7 @@
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7680407256650779935",
       "date": "2026-09-01",
-      "views": "431",
+      "views": "432",
       "note": "Fully Suited Up! Watch the H2 time travel to the Group Ride.…"
     },
     {
