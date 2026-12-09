@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-08T20:51:18.619Z",
+    "at": "2026-12-09T06:08:18.147Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,14 +25,14 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": "1.9K",
+      "views": "2K",
       "note": "*1 wheel up"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711820980766739726",
       "date": "2026-11-24",
-      "views": "822",
+      "views": "852",
       "note": "No words left Michigan don’t miss these next year !!! Join ou…"
     },
     {
@@ -46,14 +46,14 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7708829733940677901",
       "date": "2026-11-16",
-      "views": "15.3K",
+      "views": "15.4K",
       "note": "Michigan !!! We ride this Saturday 12:30 meet up 1:30 kick st…"
     },
     {
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7707068894841769229",
       "date": "2026-11-12",
-      "views": "481",
+      "views": "482",
       "note": "Sneak peaks from our photoshoot in Graffiti ally , more to co…"
     },
     {
@@ -138,14 +138,14 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7702140619048750366",
       "date": "2026-10-29",
-      "views": "663",
+      "views": "665",
       "note": "Buff X Shiftober drift pit was wild ! 🔥 Got some crashes and…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
-      "views": "810",
+      "views": "814",
       "note": "Some ones gotta play the role"
     },
     {
@@ -201,7 +201,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": "983",
+      "views": "987",
       "note": "New lid who did"
     },
     {
@@ -236,7 +236,7 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7697330032498199839",
       "date": "2026-10-16",
-      "views": "6.3K",
+      "views": "6.4K",
       "note": "POV: You stop at a gas station in Detroit for 2 minutes 💀🤣P…"
     },
     {
@@ -299,7 +299,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": "4.9K",
+      "views": "5K",
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
