@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T08:50:06.937Z",
+  "updated": "2026-12-11T07:07:24.321Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
-          "views": 1013282,
+          "views": 1013382,
           "likes": 51500,
           "followers": 10000,
           "viewsComplete": true,
@@ -15,7 +15,7 @@
         },
         "youtube": {
           "views": 12332,
-          "aboutViews": 12331,
+          "aboutViews": 12332,
           "viewsFromVideos": 12332,
           "likes": 184,
           "likesComplete": true,
@@ -117,7 +117,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 1294432,
+          "views": 1294439,
           "likes": 15818,
           "comments": 0,
           "followers": null,
@@ -150,25 +150,25 @@
             },
             {
               "id": "3964660380496577",
-              "views": 422028,
+              "views": 422031,
               "likes": 5959,
               "comments": null
             },
             {
               "id": "1054519444048442",
               "views": 339647,
-              "likes": 6951,
+              "likes": 6947,
               "comments": null
             },
             {
               "id": "1835876004050120",
-              "views": 310701,
+              "views": 310704,
               "likes": 1850,
               "comments": null
             },
             {
               "id": "1034460832833117",
-              "views": 98960,
+              "views": 98961,
               "likes": 462,
               "comments": null
             },
@@ -441,7 +441,7 @@
         }
       },
       "totals": {
-        "views": 3194346,
+        "views": 3194453,
         "likes": 88491,
         "followers": 11269
       }
@@ -454,7 +454,8 @@
           "followers": 1988,
           "viewsComplete": true,
           "videosTracked": 100,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -466,20 +467,20 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1875,
+          "followers": 1874,
           "reels": []
         }
       },
       "totals": {
         "views": 941866,
         "likes": 53200,
-        "followers": 3863
+        "followers": 3862
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 517531,
+          "views": 517635,
           "likes": 34500,
           "followers": 2100,
           "viewsComplete": true,
@@ -518,7 +519,7 @@
         }
       },
       "totals": {
-        "views": 517564,
+        "views": 517668,
         "likes": 34500,
         "followers": 2101
       }
@@ -526,7 +527,7 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 255542,
+          "views": 255561,
           "likes": 10200,
           "followers": 2096,
           "viewsComplete": true,
@@ -647,8 +648,8 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 125319,
-          "likes": 516,
+          "views": 125324,
+          "likes": 517,
           "comments": 76,
           "followers": null,
           "viewsComplete": true,
@@ -659,12 +660,6 @@
               "views": 1472,
               "likes": 10,
               "comments": 0
-            },
-            {
-              "id": "1389964106083051",
-              "views": 1400,
-              "likes": 8,
-              "comments": 1
             },
             {
               "id": "1452598850260233",
@@ -686,7 +681,7 @@
             },
             {
               "id": "827819447072579",
-              "views": 11256,
+              "views": 11259,
               "likes": 78,
               "comments": 7
             },
@@ -695,6 +690,12 @@
               "views": 801,
               "likes": 10,
               "comments": 2
+            },
+            {
+              "id": "1389964106083051",
+              "views": 1401,
+              "likes": 8,
+              "comments": 1
             },
             {
               "id": "1439889758340164",
@@ -746,8 +747,8 @@
             },
             {
               "id": "4548167802176999",
-              "views": 743,
-              "likes": 2,
+              "views": 744,
+              "likes": 3,
               "comments": 0
             },
             {
@@ -1028,8 +1029,8 @@
         }
       },
       "totals": {
-        "views": 621310,
-        "likes": 15888,
+        "views": 621334,
+        "likes": 15889,
         "followers": 2450
       }
     }
