@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:30:01.910Z",
+  "updated": "2026-12-12T16:53:19.030Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -117,7 +117,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 1294447,
+          "views": 1294450,
           "likes": 15818,
           "comments": 0,
           "followers": null,
@@ -151,24 +151,24 @@
             {
               "id": "3964660380496577",
               "views": 422033,
-              "likes": 5958,
+              "likes": 5957,
               "comments": null
             },
             {
               "id": "1054519444048442",
               "views": 339647,
-              "likes": 6947,
+              "likes": 6946,
               "comments": null
             },
             {
               "id": "1835876004050120",
-              "views": 310706,
+              "views": 310708,
               "likes": 1850,
               "comments": null
             },
             {
               "id": "1034460832833117",
-              "views": 98965,
+              "views": 98966,
               "likes": 462,
               "comments": null
             },
@@ -441,7 +441,7 @@
         }
       },
       "totals": {
-        "views": 3194465,
+        "views": 3194468,
         "likes": 88491,
         "followers": 11269
       }
@@ -449,9 +449,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 942102,
+          "views": 942197,
           "likes": 53200,
-          "followers": 1995,
+          "followers": 1996,
           "viewsComplete": true,
           "videosTracked": 100,
           "videosRefreshedThisRun": 11
@@ -466,20 +466,20 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1874,
+          "followers": 1875,
           "reels": []
         }
       },
       "totals": {
-        "views": 942102,
+        "views": 942197,
         "likes": 53200,
-        "followers": 3869
+        "followers": 3871
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 517748,
+          "views": 517805,
           "likes": 34500,
           "followers": 2104,
           "viewsComplete": true,
@@ -518,7 +518,7 @@
         }
       },
       "totals": {
-        "views": 517781,
+        "views": 517838,
         "likes": 34500,
         "followers": 2105
       }
@@ -526,16 +526,16 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 255577,
+          "views": 255601,
           "likes": 10200,
-          "followers": 2097,
+          "followers": 2098,
           "viewsComplete": true,
           "videosTracked": 25,
           "videosRefreshedThisRun": 12
         },
         "youtube": {
           "views": 91579,
-          "aboutViews": 91578,
+          "aboutViews": 91579,
           "viewsFromVideos": 91579,
           "likes": 2341,
           "likesComplete": true,
@@ -647,7 +647,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 125326,
+          "views": 125330,
           "likes": 517,
           "comments": 76,
           "followers": null,
@@ -662,7 +662,7 @@
             },
             {
               "id": "1452598850260233",
-              "views": 4256,
+              "views": 4257,
               "likes": 98,
               "comments": 4
             },
@@ -674,13 +674,13 @@
             },
             {
               "id": "1814878379680800",
-              "views": 88875,
+              "views": 88876,
               "likes": 159,
               "comments": 55
             },
             {
               "id": "827819447072579",
-              "views": 11259,
+              "views": 11260,
               "likes": 78,
               "comments": 7
             },
@@ -709,16 +709,16 @@
               "comments": 3
             },
             {
-              "id": "1453197463385322",
-              "views": 2852,
-              "likes": 34,
-              "comments": 0
-            },
-            {
               "id": "1473021438063636",
               "views": 471,
               "likes": 5,
               "comments": 1
+            },
+            {
+              "id": "1453197463385322",
+              "views": 2852,
+              "likes": 34,
+              "comments": 0
             },
             {
               "id": "1752252912553350",
@@ -727,15 +727,15 @@
               "comments": 0
             },
             {
-              "id": "2197996741072795",
-              "views": 73,
-              "likes": 1,
-              "comments": 0
-            },
-            {
               "id": "1108283541960468",
               "views": 248,
               "likes": 2,
+              "comments": 0
+            },
+            {
+              "id": "2197996741072795",
+              "views": 73,
+              "likes": 1,
               "comments": 0
             },
             {
@@ -758,7 +758,7 @@
             },
             {
               "id": "2050330608987116",
-              "views": 5804,
+              "views": 5805,
               "likes": 44,
               "comments": 2
             }
@@ -1028,9 +1028,9 @@
         }
       },
       "totals": {
-        "views": 621356,
+        "views": 621384,
         "likes": 15889,
-        "followers": 2451
+        "followers": 2452
       }
     }
   }
