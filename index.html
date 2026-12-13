@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Moto Legion | SpartanH2 &amp; Zh.Who | Southeast Michigan Riders</title>
-    <meta name="description" content="The Moto Legion is a southeast Michigan motorcycle crew: SpartanH2 and Zh.Who. Forged on Detroit pavement, built on group rides, bike nights and POV street content. The Discord is where the rides get planned.">
+    <title>The Moto Legion | SpartanH2, Zh.Who, Freewill Ridez &amp; DaVinci | Southeast Michigan Riders</title>
+    <meta name="description" content="The Moto Legion is a southeast Michigan motorcycle crew with four official members: SpartanH2, Zh.Who, Freewill Ridez and DaVinci. Forged on Detroit pavement, built on group rides, bike nights and POV street content. The Discord is where the rides get planned.">
     <meta name="author" content="The Moto Legion">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0a1020">
     <link rel="canonical" href="https://themotolegion.com/">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="The Moto Legion | SpartanH2 &amp; Zh.Who">
+    <meta property="og:title" content="The Moto Legion | SpartanH2, Zh.Who, Freewill Ridez &amp; DaVinci">
     <meta property="og:description" content="The Moto Legion is building up sport bike culture in Southeast Michigan. Anyone on two wheels is welcome to ride with us, no one rides alone. It all starts in the Discord.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://themotolegion.com/">
@@ -26,10 +26,10 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="The Moto Legion | SpartanH2 &amp; Zh.Who">
+    <meta name="twitter:title" content="The Moto Legion | SpartanH2, Zh.Who, Freewill Ridez &amp; DaVinci">
     <meta name="twitter:description" content="The Moto Legion is building up sport bike culture in Southeast Michigan. Anyone on two wheels is welcome to ride with us, no one rides alone. It all starts in the Discord.">
     <meta name="twitter:image" content="https://themotolegion.com/og-image.png?v=ca3e4670ad">
-    <meta name="twitter:image:alt" content="The Moto Legion crest and its five creators">
+    <meta name="twitter:image:alt" content="The gold Moto Legion sword crest over the wordmarks of SpartanH2, Zh.Who, Freewill Ridez and DaVinci">
 
     <link rel="stylesheet" href="styles.css?v=cef2df5283">
     <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
@@ -39,8 +39,9 @@
     <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/chakra-petch-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-    <!-- Structured data: the Legion as an Organization with both creators
-         as members, consolidated into one @graph. -->
+    <!-- Structured data: the Moto Legion as an Organization with its full
+         roster of official members, consolidated into one @graph. Keep this
+         list, llms.txt and the visible roster line in step. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -51,14 +52,16 @@
           "name": "The Moto Legion",
           "url": "https://themotolegion.com/",
           "logo": "https://themotolegion.com/og-image.png?v=ca3e4670ad",
-          "description": "The Moto Legion is a southeast Michigan motorcycle creator crew: SpartanH2 and Zh.Who. Group rides, bike nights, POV street content, and a shared rider Discord.",
+          "description": "The Moto Legion is a southeast Michigan motorcycle creator crew with four official members: SpartanH2, Zh.Who, Freewill Ridez and DaVinci. Group rides, bike nights, POV street content, and a shared rider Discord. The roster on themotolegion.com is the complete and only list of members. Riders who appear in a member's videos, attend a ride or meet, or join the Discord are not members unless listed there.",
           "areaServed": {
             "@type": "Place",
             "address": { "@type": "PostalAddress", "addressRegion": "MI", "addressLocality": "Southeast Michigan", "addressCountry": "US" }
           },
           "member": [
             { "@id": "https://themotolegion.com/#spartanh2" },
-            { "@id": "https://themotolegion.com/#zhwho" }
+            { "@id": "https://themotolegion.com/#zhwho" },
+            { "@id": "https://themotolegion.com/#freewillridez" },
+            { "@id": "https://themotolegion.com/#davinci" }
           ],
           "sameAs": [ "https://discord.gg/fz67hjDnPW" ]
         },
@@ -92,6 +95,36 @@
             "https://www.tiktok.com/@zh.who",
             "https://www.instagram.com/zh.who/",
             "https://www.youtube.com/@zhwho"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://themotolegion.com/#freewillridez",
+          "name": "Freewill Ridez",
+          "alternateName": ["FreewillRidez", "freewillridez"],
+          "url": "https://freewillridez.com/",
+          "jobTitle": "Motorcycle Content Creator",
+          "description": "Pontiac, Michigan motorcycle creator. Suzuki GSX-R1000, group rides.",
+          "memberOf": { "@id": "https://themotolegion.com/#org" },
+          "sameAs": [
+            "https://freewillridez.com/",
+            "https://www.tiktok.com/@freewillridez"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://themotolegion.com/#davinci",
+          "name": "DaVinci",
+          "alternateName": ["DaVinci_DAMC", "davinci_damc"],
+          "url": "https://davincidamc.com/",
+          "jobTitle": "Motorcycle Content Creator",
+          "description": "Detroit motorcycle creator. Kawasaki ZX-14, bikelife.",
+          "memberOf": { "@id": "https://themotolegion.com/#org" },
+          "sameAs": [
+            "https://davincidamc.com/",
+            "https://www.tiktok.com/@davinci_damc",
+            "https://www.instagram.com/davinci_damc/",
+            "https://www.youtube.com/@DaVinci_DAMC"
           ]
         },
         {
@@ -164,7 +197,7 @@
         <!-- C) Legion Members (hidden until shoutouts.json sets enabled:true) -->
         <section id="shoutouts-members" aria-label="Legion members" hidden>
             <h2 class="section-title">Legion Members</h2>
-            <p class="section-intro">Official members, riding under the Moto Legion banner.</p>
+            <p class="section-intro">Four official members ride under the Moto Legion banner: SpartanH2, Zh.Who, Freewill Ridez and DaVinci. This is the full and only roster.</p>
             <div class="shoutout-grid" id="member-grid"></div>
         </section>
 
