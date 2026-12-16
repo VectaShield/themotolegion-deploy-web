@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-16T01:33:58.878Z",
+    "at": "2026-12-16T12:53:02.426Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,7 +25,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "1.5K",
+      "views": "2.2K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
@@ -67,14 +67,14 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7707068894841769229",
       "date": "2026-11-12",
-      "views": "503",
+      "views": "505",
       "note": "Sneak peaks from our photoshoot in Graffiti ally , more to co…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704885188924427533",
       "date": "2026-11-06",
-      "views": "1.3K",
+      "views": "1.4K",
       "note": "Minds on other things my bad I missed the shift"
     },
     {
@@ -95,7 +95,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704394831698742542",
       "date": "2026-11-04",
-      "views": "2K",
+      "views": "2.1K",
       "note": "Random Tuesday with the gang"
     },
     {
@@ -152,14 +152,14 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7702140619048750366",
       "date": "2026-10-29",
-      "views": "671",
+      "views": "672",
       "note": "Buff X Shiftober drift pit was wild ! 🔥 Got some crashes and…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
-      "views": "837",
+      "views": "839",
       "note": "Some ones gotta play the role"
     },
     {
