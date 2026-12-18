@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:37:48.003Z",
+  "updated": "2026-12-18T08:13:49.288Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -407,9 +407,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 948002,
+          "views": 948656,
           "likes": 53700,
-          "followers": 2034,
+          "followers": 2037,
           "viewsComplete": true,
           "videosTracked": 101,
           "videosRefreshedThisRun": 11
@@ -424,20 +424,20 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1874,
+          "followers": 1873,
           "reels": []
         }
       },
       "totals": {
-        "views": 948002,
+        "views": 948656,
         "likes": 53700,
-        "followers": 3908
+        "followers": 3910
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 519850,
+          "views": 519909,
           "likes": 34800,
           "followers": 2135,
           "viewsComplete": true,
@@ -476,7 +476,7 @@
         }
       },
       "totals": {
-        "views": 519883,
+        "views": 519942,
         "likes": 34800,
         "followers": 2136
       }
@@ -698,15 +698,15 @@
               "comments": 0
             },
             {
-              "id": "2485078775319288",
-              "views": 76,
-              "likes": 1,
-              "comments": 0
-            },
-            {
               "id": "4548167802176999",
               "views": 748,
               "likes": 3,
+              "comments": 0
+            },
+            {
+              "id": "2485078775319288",
+              "views": 76,
+              "likes": 1,
               "comments": 0
             },
             {
