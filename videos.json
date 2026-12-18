@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-17T16:55:54.025Z",
+    "at": "2026-12-18T00:59:27.183Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,7 +25,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "4.1K",
+      "views": "4.7K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
@@ -60,14 +60,14 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7708829733940677901",
       "date": "2026-11-16",
-      "views": "15.5K",
+      "views": "15.6K",
       "note": "Michigan !!! We ride this Saturday 12:30 meet up 1:30 kick st…"
     },
     {
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7707068894841769229",
       "date": "2026-11-12",
-      "views": "505",
+      "views": "506",
       "note": "Sneak peaks from our photoshoot in Graffiti ally , more to co…"
     },
     {
@@ -159,7 +159,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
-      "views": "850",
+      "views": "854",
       "note": "Some ones gotta play the role"
     },
     {
@@ -593,7 +593,7 @@
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7680407256650779935",
       "date": "2026-09-01",
-      "views": "437",
+      "views": "438",
       "note": "Fully Suited Up! Watch the H2 time travel to the Group Ride.…"
     },
     {
