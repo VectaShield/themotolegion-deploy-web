@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T08:13:49.288Z",
+  "updated": "2026-12-18T18:53:30.243Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
-          "views": 1013392,
+          "views": 1013393,
           "likes": 51500,
           "followers": 10000,
           "viewsComplete": true,
@@ -14,9 +14,9 @@
           "likesBaseline": 5700
         },
         "youtube": {
-          "views": 12333,
+          "views": 12337,
           "aboutViews": 12333,
-          "viewsFromVideos": 12333,
+          "viewsFromVideos": 12337,
           "likes": 184,
           "likesComplete": true,
           "followers": 15,
@@ -44,7 +44,7 @@
             },
             {
               "id": "i1I24YzDr_s",
-              "views": 1182,
+              "views": 1186,
               "likes": 26
             },
             {
@@ -399,7 +399,7 @@
         }
       },
       "totals": {
-        "views": 3194507,
+        "views": 3194512,
         "likes": 88491,
         "followers": 11269
       }
@@ -407,9 +407,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 948656,
+          "views": 948899,
           "likes": 53700,
-          "followers": 2037,
+          "followers": 2039,
           "viewsComplete": true,
           "videosTracked": 101,
           "videosRefreshedThisRun": 11
@@ -424,22 +424,22 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1873,
+          "followers": 1872,
           "reels": []
         }
       },
       "totals": {
-        "views": 948656,
+        "views": 948899,
         "likes": 53700,
-        "followers": 3910
+        "followers": 3911
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 519909,
+          "views": 519955,
           "likes": 34800,
-          "followers": 2135,
+          "followers": 2134,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,26 +476,25 @@
         }
       },
       "totals": {
-        "views": 519942,
+        "views": 519988,
         "likes": 34800,
-        "followers": 2136
+        "followers": 2135
       }
     },
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 255672,
+          "views": 255675,
           "likes": 10200,
-          "followers": 2095,
+          "followers": 2091,
           "viewsComplete": true,
           "videosTracked": 25,
-          "videosRefreshedThisRun": 12,
-          "stale": true
+          "videosRefreshedThisRun": 12
         },
         "youtube": {
-          "views": 91589,
-          "aboutViews": 91589,
-          "viewsFromVideos": 91589,
+          "views": 91591,
+          "aboutViews": 91590,
+          "viewsFromVideos": 91591,
           "likes": 2341,
           "likesComplete": true,
           "followers": 174,
@@ -593,11 +592,10 @@
             },
             {
               "id": "5TWgxkLyNUI",
-              "views": 769,
-              "likes": 28
+              "views": 771,
+              "likes": 29
             }
-          ],
-          "likesHeld": true
+          ]
         },
         "rumble": {
           "views": null,
@@ -698,15 +696,15 @@
               "comments": 0
             },
             {
-              "id": "4548167802176999",
-              "views": 748,
-              "likes": 3,
-              "comments": 0
-            },
-            {
               "id": "2485078775319288",
               "views": 76,
               "likes": 1,
+              "comments": 0
+            },
+            {
+              "id": "4548167802176999",
+              "views": 748,
+              "likes": 3,
               "comments": 0
             },
             {
@@ -987,9 +985,9 @@
         }
       },
       "totals": {
-        "views": 621521,
+        "views": 621526,
         "likes": 15889,
-        "followers": 2448
+        "followers": 2444
       }
     }
   }
