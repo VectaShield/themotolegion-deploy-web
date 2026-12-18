@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:53:30.243Z",
+  "updated": "2026-12-18T23:42:07.805Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,7 +11,8 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
           "views": 12337,
@@ -407,9 +408,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 948899,
-          "likes": 53700,
-          "followers": 2039,
+          "views": 949084,
+          "likes": 53800,
+          "followers": 2044,
           "viewsComplete": true,
           "videosTracked": 101,
           "videosRefreshedThisRun": 11
@@ -429,15 +430,15 @@
         }
       },
       "totals": {
-        "views": 948899,
-        "likes": 53700,
-        "followers": 3911
+        "views": 949084,
+        "likes": 53800,
+        "followers": 3916
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 519955,
+          "views": 519980,
           "likes": 34800,
           "followers": 2134,
           "viewsComplete": true,
@@ -476,7 +477,7 @@
         }
       },
       "totals": {
-        "views": 519988,
+        "views": 520013,
         "likes": 34800,
         "followers": 2135
       }
@@ -484,17 +485,17 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 255675,
+          "views": 255852,
           "likes": 10200,
           "followers": 2091,
           "viewsComplete": true,
-          "videosTracked": 25,
-          "videosRefreshedThisRun": 12
+          "videosTracked": 26,
+          "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 91591,
+          "views": 91592,
           "aboutViews": 91590,
-          "viewsFromVideos": 91591,
+          "viewsFromVideos": 91592,
           "likes": 2341,
           "likesComplete": true,
           "followers": 174,
@@ -592,7 +593,7 @@
             },
             {
               "id": "5TWgxkLyNUI",
-              "views": 771,
+              "views": 772,
               "likes": 29
             }
           ]
@@ -985,7 +986,7 @@
         }
       },
       "totals": {
-        "views": 621526,
+        "views": 621704,
         "likes": 15889,
         "followers": 2444
       }
