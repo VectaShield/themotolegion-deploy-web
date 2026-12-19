@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-18T23:04:20.451Z",
+    "at": "2026-12-19T08:36:15.853Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,28 +25,28 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7720745981767126302",
       "date": "2026-12-18",
-      "views": "157",
+      "views": "1.8K",
       "note": "Which one are you taking home? 👀 Or if you've got a \"better\"…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "5.4K",
+      "views": "5.7K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": "1.3K",
+      "views": "1.4K",
       "note": ""
     },
     {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": "2.6K",
+      "views": "2.7K",
       "note": "*1 wheel up"
     },
     {
@@ -60,7 +60,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": "2.5K",
+      "views": "2.6K",
       "note": "Freewillridez always on my mind"
     },
     {
@@ -166,7 +166,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7701397888517147917",
       "date": "2026-10-27",
-      "views": "858",
+      "views": "860",
       "note": "Some ones gotta play the role"
     },
     {
@@ -320,7 +320,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": "5K",
+      "views": "5.1K",
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
@@ -397,7 +397,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7690235812377660703",
       "date": "2026-09-27",
-      "views": "1.1K",
+      "views": "1.2K",
       "note": "Free will ridez x DTB"
     },
     {
