@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:33:24.060Z",
+  "updated": "2026-12-21T08:52:29.297Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,11 +11,12 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
           "views": 12339,
-          "aboutViews": 12338,
+          "aboutViews": 12339,
           "viewsFromVideos": 12339,
           "likes": 184,
           "likesComplete": true,
@@ -407,9 +408,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 950305,
+          "views": 950547,
           "likes": 53900,
-          "followers": 2048,
+          "followers": 2051,
           "viewsComplete": true,
           "videosTracked": 101,
           "videosRefreshedThisRun": 11
@@ -429,9 +430,9 @@
         }
       },
       "totals": {
-        "views": 950305,
+        "views": 950547,
         "likes": 53900,
-        "followers": 3919
+        "followers": 3922
       }
     },
     "davinci": {
@@ -442,7 +443,8 @@
           "followers": 2138,
           "viewsComplete": true,
           "videosTracked": 53,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "youtube": {
           "views": 33,
@@ -484,17 +486,17 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260235,
+          "views": 260254,
           "likes": 11100,
-          "followers": 2090,
+          "followers": 2089,
           "viewsComplete": true,
           "videosTracked": 26,
           "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 91593,
+          "views": 91595,
           "aboutViews": 91593,
-          "viewsFromVideos": 91593,
+          "viewsFromVideos": 91595,
           "likes": 2341,
           "likesComplete": true,
           "followers": 174,
@@ -507,7 +509,7 @@
             },
             {
               "id": "A7t4mtWW9yw",
-              "views": 384,
+              "views": 385,
               "likes": 8
             },
             {
@@ -592,7 +594,7 @@
             },
             {
               "id": "5TWgxkLyNUI",
-              "views": 772,
+              "views": 773,
               "likes": 29
             }
           ],
@@ -612,12 +614,6 @@
           "viewsComplete": true,
           "likesComplete": true,
           "reels": [
-            {
-              "id": "1369174235371391",
-              "views": 857,
-              "likes": 4,
-              "comments": 0
-            },
             {
               "id": "1602728984809009",
               "views": 1473,
@@ -719,6 +715,12 @@
               "views": 5818,
               "likes": 44,
               "comments": 2
+            },
+            {
+              "id": "1369174235371391",
+              "views": 857,
+              "likes": 4,
+              "comments": 0
             }
           ],
           "videosTracked": 19,
@@ -986,9 +988,9 @@
         }
       },
       "totals": {
-        "views": 626095,
+        "views": 626116,
         "likes": 16789,
-        "followers": 2443
+        "followers": 2442
       }
     }
   }
