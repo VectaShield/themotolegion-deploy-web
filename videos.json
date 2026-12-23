@@ -12,9 +12,9 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-23T02:55:24.982Z",
+    "at": "2026-12-23T10:54:26.439Z",
     "ok": {
-      "spartanh2": true,
+      "spartanh2": false,
       "zhwho": true,
       "freewillridez": true,
       "davinci": true
@@ -32,7 +32,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "7.2K",
+      "views": "7.3K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
@@ -60,7 +60,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7711786540761926925",
       "date": "2026-11-24",
-      "views": "2.9K",
+      "views": "3K",
       "note": "Freewillridez always on my mind"
     },
     {
@@ -85,18 +85,18 @@
       "note": "Minds on other things my bad I missed the shift"
     },
     {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7704472146277354783",
-      "date": "2026-11-05",
-      "views": "11.2K",
-      "note": "https://discord.gg/MotoLegion The Broken Riders is dead if yo…"
-    },
-    {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7704745796700245262",
       "date": "2026-11-05",
       "views": "2.2K",
       "note": "Imagine living in Michigan, and not being a part of this free…"
+    },
+    {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7704472146277354783",
+      "date": "2026-11-05",
+      "views": "11.2K",
+      "note": "https://discord.gg/MotoLegion The Broken Riders is dead if yo…"
     },
     {
       "creator": "freewillridez",
@@ -116,8 +116,22 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7704029423460273439",
       "date": "2026-11-03",
-      "views": "4.2K",
+      "views": "4.3K",
       "note": "70 degrees in Michigan"
+    },
+    {
+      "creator": "zhwho",
+      "url": "https://www.tiktok.com/@zh.who/video/7703284165050961182",
+      "date": "2026-11-01",
+      "views": "1.1K",
+      "note": "Truck almost took out so he hit him with the double pump 🍆💦…"
+    },
+    {
+      "creator": "freewillridez",
+      "url": "https://www.tiktok.com/@freewillridez/video/7703264272737963277",
+      "date": "2026-11-01",
+      "views": "10.7K",
+      "note": "Michigan lets ride one last time this season !!!! Tuesday Nov…"
     },
     {
       "creator": "spartanh2",
@@ -133,20 +147,6 @@
       "date": "2026-11-01",
       "views": "484",
       "note": "Halloween Costume Ride with Ms SpartanH2 Clip Cam for all the…"
-    },
-    {
-      "creator": "zhwho",
-      "url": "https://www.tiktok.com/@zh.who/video/7703284165050961182",
-      "date": "2026-11-01",
-      "views": "1.1K",
-      "note": "Truck almost took out so he hit him with the double pump 🍆💦…"
-    },
-    {
-      "creator": "freewillridez",
-      "url": "https://www.tiktok.com/@freewillridez/video/7703264272737963277",
-      "date": "2026-11-01",
-      "views": "10.7K",
-      "note": "Michigan lets ride one last time this season !!!! Tuesday Nov…"
     },
     {
       "creator": "freewillridez",
@@ -429,13 +429,6 @@
       "note": "I’ve been in the car community for a very long time and unfor…"
     },
     {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7687781505409617182",
-      "date": "2026-09-21",
-      "views": "1.1K",
-      "note": "🏴‍☠️ Moto Show"
-    },
-    {
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7687822801679568159",
       "date": "2026-09-21",
@@ -455,6 +448,13 @@
       "date": "2026-09-21",
       "views": "9",
       "note": "Check out the website freewillridez.com"
+    },
+    {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7687781505409617182",
+      "date": "2026-09-21",
+      "views": "1.1K",
+      "note": "🏴‍☠️ Moto Show"
     },
     {
       "creator": "zhwho",
@@ -513,13 +513,6 @@
       "note": "FREEWILLRIDEZ DETROITS GROUP RIDE !!!"
     },
     {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7684728081977855263",
-      "date": "2026-09-12",
-      "views": "376",
-      "note": "Group ride video coming soon! HUGE TURNOUT 🏴‍☠️ Moto Legion"
-    },
-    {
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7684766664193330462",
       "date": "2026-09-12",
@@ -535,17 +528,17 @@
     },
     {
       "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7684728081977855263",
+      "date": "2026-09-12",
+      "views": "376",
+      "note": "Group ride video coming soon! HUGE TURNOUT 🏴‍☠️ Moto Legion"
+    },
+    {
+      "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7684134926563757342",
       "date": "2026-09-11",
       "views": "505",
       "note": "This event is free. Start: SPEEDWAY 2980 JOHN R RD TROY, MI 4…"
-    },
-    {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7682971179346300190",
-      "date": "2026-09-08",
-      "views": "38K",
-      "note": "UPDATE 2 ARREST. Lawsuit incomming. He was arrested at the Ca…"
     },
     {
       "creator": "freewillridez",
@@ -556,10 +549,10 @@
     },
     {
       "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7682552567355788575",
-      "date": "2026-09-06",
-      "views": "183.5K",
-      "note": "ARREST UPDATE. Lawsuit incoming. He was arrested at the Cars…"
+      "url": "https://www.tiktok.com/@spartan.h2/video/7682971179346300190",
+      "date": "2026-09-08",
+      "views": "38K",
+      "note": "UPDATE 2 ARREST. Lawsuit incomming. He was arrested at the Ca…"
     },
     {
       "creator": "zhwho",
@@ -569,18 +562,18 @@
       "note": "Semi truck VS ZH2. Close call had me worried 😅✌️"
     },
     {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7682552567355788575",
+      "date": "2026-09-06",
+      "views": "183.5K",
+      "note": "ARREST UPDATE. Lawsuit incoming. He was arrested at the Cars…"
+    },
+    {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7681756657210150158",
       "date": "2026-09-04",
       "views": "701",
       "note": "“I’ll finish what you started”"
-    },
-    {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7681459595352558878",
-      "date": "2026-09-03",
-      "views": "1.2K",
-      "note": "SpartanH2 x EMmeet VIP"
     },
     {
       "creator": "freewillridez",
@@ -598,17 +591,17 @@
     },
     {
       "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7681459595352558878",
+      "date": "2026-09-03",
+      "views": "1.2K",
+      "note": "SpartanH2 x EMmeet VIP"
+    },
+    {
+      "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7680407256650779935",
       "date": "2026-09-01",
       "views": "444",
       "note": "Fully Suited Up! Watch the H2 time travel to the Group Ride.…"
-    },
-    {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7680347177130020126",
-      "date": "2026-08-31",
-      "views": "722",
-      "note": "See at on the 19th of September at Huntington Place, Detroit.…"
     },
     {
       "creator": "zhwho",
@@ -617,6 +610,13 @@
       "views": "79.6K",
       "pinned": true,
       "note": "Bros ex left him for a biker so he doesn't like bikes ✌️🥀😅 H2"
+    },
+    {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7680347177130020126",
+      "date": "2026-08-31",
+      "views": "722",
+      "note": "See at on the 19th of September at Huntington Place, Detroit.…"
     },
     {
       "creator": "freewillridez",
@@ -668,13 +668,6 @@
       "note": "Ninja plzzzz group ride 8-22-26 @🩷🏍️ Ninja Jen 🏍️🩷 🇮🇹 @…"
     },
     {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7676989391042055454",
-      "date": "2026-08-22",
-      "views": "5.3K",
-      "note": "Crashed Motorcycle at Milan Dragway! Hoping Frank recovers qu…"
-    },
-    {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7676950184944766238",
       "date": "2026-08-22",
@@ -682,11 +675,25 @@
       "note": "🇮🇹 A tavola non si invecchia🤌"
     },
     {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7676989391042055454",
+      "date": "2026-08-22",
+      "views": "5.3K",
+      "note": "Crashed Motorcycle at Milan Dragway! Hoping Frank recovers qu…"
+    },
+    {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7675043265439108365",
       "date": "2026-08-17",
       "views": "284",
       "note": "FREEWILLRIDEZ NEXT GROUP RIDE IS IN PONTIAC, MICHIGAN, AUGUST…"
+    },
+    {
+      "creator": "freewillridez",
+      "url": "https://www.tiktok.com/@freewillridez/video/7674680677144612109",
+      "date": "2026-08-16",
+      "views": "762",
+      "note": "Michigan have you not heard of the FREEWILRIDEZ GROUP RIDEZ Y…"
     },
     {
       "creator": "spartanh2",
@@ -715,13 +722,6 @@
       "date": "2026-08-16",
       "views": "11.1K",
       "note": "Part 1 Free Will Rides Dream Cruise Woodward Dream Cruise get…"
-    },
-    {
-      "creator": "freewillridez",
-      "url": "https://www.tiktok.com/@freewillridez/video/7674680677144612109",
-      "date": "2026-08-16",
-      "views": "762",
-      "note": "Michigan have you not heard of the FREEWILRIDEZ GROUP RIDEZ Y…"
     },
     {
       "creator": "spartanh2",
@@ -759,18 +759,18 @@
       "note": "The Babadook"
     },
     {
-      "creator": "spartanh2",
-      "url": "https://www.tiktok.com/@spartan.h2/video/7668431413955267870",
-      "date": "2026-07-30",
-      "views": "9.1K",
-      "note": "Stealing Morgan Wallen's girls part 2, the backpack ride"
-    },
-    {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillflow/video/7668160214062927118",
       "date": "2026-07-30",
       "views": "815",
       "note": "Love me while I’m here"
+    },
+    {
+      "creator": "spartanh2",
+      "url": "https://www.tiktok.com/@spartan.h2/video/7668431413955267870",
+      "date": "2026-07-30",
+      "views": "9.1K",
+      "note": "Stealing Morgan Wallen's girls part 2, the backpack ride"
     },
     {
       "creator": "zhwho",
@@ -787,6 +787,13 @@
       "note": "You can say what you want about our group rides, but they're…"
     },
     {
+      "creator": "zhwho",
+      "url": "https://www.tiktok.com/@zh.who/video/7667202527334567199",
+      "date": "2026-07-27",
+      "views": "1.1K",
+      "note": "Are we being followed??? Wild night in Detroit, pt. 2"
+    },
+    {
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7667101623184854285",
       "date": "2026-07-27",
@@ -799,13 +806,6 @@
       "date": "2026-07-27",
       "views": "9.9K",
       "note": "He's got TWO backpacks!"
-    },
-    {
-      "creator": "zhwho",
-      "url": "https://www.tiktok.com/@zh.who/video/7667202527334567199",
-      "date": "2026-07-27",
-      "views": "1.1K",
-      "note": "Are we being followed??? Wild night in Detroit, pt. 2"
     },
     {
       "creator": "freewillridez",
