@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:46:24.195Z",
+  "updated": "2026-12-23T19:57:44.869Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -14,9 +14,9 @@
           "likesBaseline": 5700
         },
         "youtube": {
-          "views": 12339,
+          "views": 12341,
           "aboutViews": 12339,
-          "viewsFromVideos": 12339,
+          "viewsFromVideos": 12341,
           "likes": 184,
           "likesComplete": true,
           "followers": 15,
@@ -59,7 +59,7 @@
             },
             {
               "id": "UQ3nlWKrIIQ",
-              "views": 1574,
+              "views": 1576,
               "likes": 11
             },
             {
@@ -399,7 +399,7 @@
         }
       },
       "totals": {
-        "views": 3194523,
+        "views": 3194525,
         "likes": 88491,
         "followers": 11261
       }
@@ -412,7 +412,8 @@
           "followers": 2056,
           "viewsComplete": true,
           "videosTracked": 101,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -437,9 +438,9 @@
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520488,
+          "views": 520525,
           "likes": 34900,
-          "followers": 2145,
+          "followers": 2146,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,25 +477,25 @@
         }
       },
       "totals": {
-        "views": 520521,
+        "views": 520558,
         "likes": 34900,
-        "followers": 2146
+        "followers": 2147
       }
     },
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260394,
+          "views": 260405,
           "likes": 11100,
-          "followers": 2089,
+          "followers": 2088,
           "viewsComplete": true,
           "videosTracked": 26,
           "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 92287,
-          "aboutViews": 91600,
-          "viewsFromVideos": 92287,
+          "views": 92311,
+          "aboutViews": 92296,
+          "viewsFromVideos": 92311,
           "likes": 2354,
           "likesComplete": true,
           "followers": 178,
@@ -527,7 +528,7 @@
             },
             {
               "id": "Y_QC4Zfnccc",
-              "views": 681,
+              "views": 705,
               "likes": 14
             },
             {
@@ -900,9 +901,9 @@
         }
       },
       "totals": {
-        "views": 626950,
+        "views": 626985,
         "likes": 16802,
-        "followers": 2446
+        "followers": 2445
       }
     }
   }
