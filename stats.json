@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:57:44.869Z",
+  "updated": "2026-12-24T00:20:34.634Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -108,7 +108,8 @@
               "likes": 17
             }
           ],
-          "likesHeld": true
+          "likesHeld": true,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -407,13 +408,12 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 951555,
+          "views": 951808,
           "likes": 54000,
-          "followers": 2056,
+          "followers": 2054,
           "viewsComplete": true,
           "videosTracked": 101,
-          "videosRefreshedThisRun": 11,
-          "stale": true
+          "videosRefreshedThisRun": 11
         },
         "rumble": {
           "views": null,
@@ -430,15 +430,15 @@
         }
       },
       "totals": {
-        "views": 951555,
+        "views": 951808,
         "likes": 54000,
-        "followers": 3926
+        "followers": 3924
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520525,
+          "views": 520547,
           "likes": 34900,
           "followers": 2146,
           "viewsComplete": true,
@@ -459,7 +459,8 @@
               "views": 33,
               "likes": 0
             }
-          ]
+          ],
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -477,7 +478,7 @@
         }
       },
       "totals": {
-        "views": 520558,
+        "views": 520580,
         "likes": 34900,
         "followers": 2147
       }
@@ -485,7 +486,7 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260405,
+          "views": 260439,
           "likes": 11100,
           "followers": 2088,
           "viewsComplete": true,
@@ -601,7 +602,8 @@
               "views": 775,
               "likes": 29
             }
-          ]
+          ],
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -637,7 +639,8 @@
             }
           ],
           "videosTracked": 19,
-          "videosRefreshedThisRun": 3
+          "videosRefreshedThisRun": 3,
+          "stale": true
         },
         "instagram": {
           "views": 148874,
@@ -901,7 +904,7 @@
         }
       },
       "totals": {
-        "views": 626985,
+        "views": 627019,
         "likes": 16802,
         "followers": 2445
       }
