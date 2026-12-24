@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-23T18:13:05.160Z",
+    "at": "2026-12-24T03:42:26.117Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,28 +25,28 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7720745981767126302",
       "date": "2026-12-18",
-      "views": "4.7K",
+      "views": "4.8K",
       "note": "Which one are you taking home? 👀 Or if you've got a \"better\"…"
     },
     {
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "7.3K",
+      "views": "7.5K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": "1.4K",
+      "views": "1.5K",
       "note": ""
     },
     {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": "2.8K",
+      "views": "2.9K",
       "note": "*1 wheel up"
     },
     {
@@ -159,7 +159,7 @@
       "creator": "zhwho",
       "url": "https://www.tiktok.com/@zh.who/video/7702140619048750366",
       "date": "2026-10-29",
-      "views": "672",
+      "views": "673",
       "note": "Buff X Shiftober drift pit was wild ! 🔥 Got some crashes and…"
     },
     {
