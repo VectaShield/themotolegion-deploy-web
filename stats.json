@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:20:34.634Z",
+  "updated": "2026-12-24T08:50:48.785Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,11 +11,12 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
           "views": 12341,
-          "aboutViews": 12339,
+          "aboutViews": 12341,
           "viewsFromVideos": 12341,
           "likes": 184,
           "likesComplete": true,
@@ -108,8 +109,7 @@
               "likes": 17
             }
           ],
-          "likesHeld": true,
-          "stale": true
+          "likesHeld": true
         },
         "rumble": {
           "views": null,
@@ -408,9 +408,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 951808,
+          "views": 951997,
           "likes": 54000,
-          "followers": 2054,
+          "followers": 2056,
           "viewsComplete": true,
           "videosTracked": 101,
           "videosRefreshedThisRun": 11
@@ -425,20 +425,20 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1870,
+          "followers": 1869,
           "reels": []
         }
       },
       "totals": {
-        "views": 951808,
+        "views": 951997,
         "likes": 54000,
-        "followers": 3924
+        "followers": 3925
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520547,
+          "views": 520581,
           "likes": 34900,
           "followers": 2146,
           "viewsComplete": true,
@@ -459,8 +459,7 @@
               "views": 33,
               "likes": 0
             }
-          ],
-          "stale": true
+          ]
         },
         "rumble": {
           "views": null,
@@ -478,7 +477,7 @@
         }
       },
       "totals": {
-        "views": 520580,
+        "views": 520614,
         "likes": 34900,
         "followers": 2147
       }
@@ -486,7 +485,7 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260439,
+          "views": 260468,
           "likes": 11100,
           "followers": 2088,
           "viewsComplete": true,
@@ -494,12 +493,12 @@
           "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 92311,
-          "aboutViews": 92296,
-          "viewsFromVideos": 92311,
+          "views": 92319,
+          "aboutViews": 92316,
+          "viewsFromVideos": 92319,
           "likes": 2354,
           "likesComplete": true,
-          "followers": 178,
+          "followers": 177,
           "viewsComplete": true,
           "videos": [
             {
@@ -529,7 +528,7 @@
             },
             {
               "id": "Y_QC4Zfnccc",
-              "views": 705,
+              "views": 713,
               "likes": 14
             },
             {
@@ -602,8 +601,7 @@
               "views": 775,
               "likes": 29
             }
-          ],
-          "stale": true
+          ]
         },
         "rumble": {
           "views": null,
@@ -639,8 +637,7 @@
             }
           ],
           "videosTracked": 19,
-          "videosRefreshedThisRun": 3,
-          "stale": true
+          "videosRefreshedThisRun": 3
         },
         "instagram": {
           "views": 148874,
@@ -904,9 +901,9 @@
         }
       },
       "totals": {
-        "views": 627019,
+        "views": 627056,
         "likes": 16802,
-        "followers": 2445
+        "followers": 2444
       }
     }
   }
