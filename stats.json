@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:58:37.647Z",
+  "updated": "2026-12-25T00:14:35.372Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -407,7 +407,7 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 952167,
+          "views": 952246,
           "likes": 54000,
           "followers": 2063,
           "viewsComplete": true,
@@ -429,7 +429,7 @@
         }
       },
       "totals": {
-        "views": 952167,
+        "views": 952246,
         "likes": 54000,
         "followers": 3932
       }
@@ -437,9 +437,9 @@
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520642,
+          "views": 520689,
           "likes": 34900,
-          "followers": 2151,
+          "followers": 2152,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,15 +476,15 @@
         }
       },
       "totals": {
-        "views": 520675,
+        "views": 520722,
         "likes": 34900,
-        "followers": 2152
+        "followers": 2153
       }
     },
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260498,
+          "views": 260505,
           "likes": 11100,
           "followers": 2088,
           "viewsComplete": true,
@@ -492,9 +492,9 @@
           "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 92332,
+          "views": 92336,
           "aboutViews": 92322,
-          "viewsFromVideos": 92332,
+          "viewsFromVideos": 92336,
           "likes": 2355,
           "likesComplete": true,
           "followers": 177,
@@ -507,7 +507,7 @@
             },
             {
               "id": "A7t4mtWW9yw",
-              "views": 385,
+              "views": 386,
               "likes": 8
             },
             {
@@ -527,7 +527,7 @@
             },
             {
               "id": "Y_QC4Zfnccc",
-              "views": 726,
+              "views": 729,
               "likes": 15
             },
             {
@@ -900,7 +900,7 @@
         }
       },
       "totals": {
-        "views": 627099,
+        "views": 627110,
         "likes": 16803,
         "followers": 2444
       }
