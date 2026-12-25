@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T08:59:23.183Z",
+  "updated": "2026-12-25T19:49:52.503Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
           "views": 1013401,
           "likes": 51500,
-          "followers": 9989,
+          "followers": 9988,
           "viewsComplete": true,
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
@@ -15,7 +15,7 @@
         },
         "youtube": {
           "views": 12343,
-          "aboutViews": 12341,
+          "aboutViews": 12343,
           "viewsFromVideos": 12343,
           "likes": 184,
           "likesComplete": true,
@@ -401,7 +401,7 @@
       "totals": {
         "views": 3194528,
         "likes": 88491,
-        "followers": 11258
+        "followers": 11257
       }
     },
     "freewillridez": {
@@ -412,7 +412,8 @@
           "followers": 2067,
           "viewsComplete": true,
           "videosTracked": 101,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -442,7 +443,8 @@
           "followers": 2152,
           "viewsComplete": true,
           "videosTracked": 53,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "youtube": {
           "views": 33,
@@ -484,7 +486,7 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260519,
+          "views": 260532,
           "likes": 11100,
           "followers": 2088,
           "viewsComplete": true,
@@ -543,7 +545,7 @@
             {
               "id": "-HFioIy7BK0",
               "views": 4058,
-              "likes": 107
+              "likes": 106
             },
             {
               "id": "j4bQs65U8Fk",
@@ -901,7 +903,7 @@
         }
       },
       "totals": {
-        "views": 627124,
+        "views": 627137,
         "likes": 16803,
         "followers": 2444
       }
