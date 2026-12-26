@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-26T03:21:47.926Z",
+    "at": "2026-12-26T10:36:55.322Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,7 +25,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7723387420489649422",
       "date": "2026-12-25",
-      "views": "293",
+      "views": "326",
       "note": "Myrtle Beach 🙌🏼🙌🏼"
     },
     {
@@ -39,14 +39,14 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "8K",
+      "views": "8.1K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": "0",
+      "views": "1.5K",
       "note": ""
     },
     {
@@ -123,7 +123,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7704029423460273439",
       "date": "2026-11-03",
-      "views": "0",
+      "views": "4.3K",
       "note": "70 degrees in Michigan"
     },
     {
@@ -229,7 +229,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": "0",
+      "views": "1.1K",
       "note": "New lid who did"
     },
     {
@@ -327,7 +327,7 @@
       "creator": "davinci",
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": "0",
+      "views": "5.1K",
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
