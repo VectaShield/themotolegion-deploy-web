@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:51:17.671Z",
+  "updated": "2026-12-26T23:39:48.187Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,12 +11,13 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
-          "views": 12343,
+          "views": 12344,
           "aboutViews": 12343,
-          "viewsFromVideos": 12343,
+          "viewsFromVideos": 12344,
           "likes": 184,
           "likesComplete": true,
           "followers": 15,
@@ -54,7 +55,7 @@
             },
             {
               "id": "QK2AP1IYgxA",
-              "views": 1589,
+              "views": 1590,
               "likes": 22
             },
             {
@@ -399,7 +400,7 @@
         }
       },
       "totals": {
-        "views": 3194528,
+        "views": 3194529,
         "likes": 88491,
         "followers": 11254
       }
@@ -412,7 +413,8 @@
           "followers": 2074,
           "viewsComplete": true,
           "videosTracked": 102,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -437,9 +439,9 @@
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520890,
+          "views": 520914,
           "likes": 34900,
-          "followers": 2155,
+          "followers": 2156,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,9 +478,9 @@
         }
       },
       "totals": {
-        "views": 520923,
+        "views": 520947,
         "likes": 34900,
-        "followers": 2156
+        "followers": 2157
       }
     },
     "zhwho": {
@@ -489,7 +491,8 @@
           "followers": 2088,
           "viewsComplete": true,
           "videosTracked": 26,
-          "videosRefreshedThisRun": 13
+          "videosRefreshedThisRun": 13,
+          "stale": true
         },
         "youtube": {
           "views": 92339,
