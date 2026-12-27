@@ -12,7 +12,7 @@
   ],
   "_auto": "This file is auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id (an empty \"\" note stays empty); \"views\"/\"pinned\" are recomputed. New/removed videos and note/pinned/date changes are written on every run; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write and per-creator fetch health.",
   "_lastRefresh": {
-    "at": "2026-12-27T00:01:55.887Z",
+    "at": "2026-12-27T06:33:18.515Z",
     "ok": {
       "spartanh2": true,
       "zhwho": true,
@@ -25,7 +25,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7723387420489649422",
       "date": "2026-12-25",
-      "views": "389",
+      "views": "418",
       "note": "Myrtle Beach 🙌🏼🙌🏼"
     },
     {
@@ -39,7 +39,7 @@
       "creator": "freewillridez",
       "url": "https://www.tiktok.com/@freewillridez/video/7718503096317512973",
       "date": "2026-12-12",
-      "views": "8.2K",
+      "views": "8.3K",
       "note": "Somewhere mentally cruising in Myrtle Beach"
     },
     {
@@ -95,7 +95,7 @@
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7704472146277354783",
       "date": "2026-11-05",
-      "views": "11.2K",
+      "views": "11.3K",
       "note": "https://discord.gg/MotoLegion The Broken Riders is dead if yo…"
     },
     {
@@ -544,7 +544,7 @@
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7684134926563757342",
       "date": "2026-09-11",
-      "views": "505",
+      "views": "507",
       "note": "This event is free. Start: SPEEDWAY 2980 JOHN R RD TROY, MI 4…"
     },
     {
@@ -607,7 +607,7 @@
       "creator": "spartanh2",
       "url": "https://www.tiktok.com/@spartan.h2/video/7680407256650779935",
       "date": "2026-09-01",
-      "views": "444",
+      "views": "445",
       "note": "Fully Suited Up! Watch the H2 time travel to the Group Ride.…"
     },
     {
