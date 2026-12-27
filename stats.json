@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:48:59.700Z",
+  "updated": "2026-12-27T18:52:12.233Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -15,7 +15,7 @@
         },
         "youtube": {
           "views": 12346,
-          "aboutViews": 12344,
+          "aboutViews": 12346,
           "viewsFromVideos": 12346,
           "likes": 184,
           "likesComplete": true,
@@ -407,13 +407,12 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 953082,
+          "views": 953561,
           "likes": 54100,
-          "followers": 2074,
+          "followers": 2076,
           "viewsComplete": true,
           "videosTracked": 102,
-          "videosRefreshedThisRun": 11,
-          "stale": true
+          "videosRefreshedThisRun": 11
         },
         "rumble": {
           "views": null,
@@ -430,15 +429,15 @@
         }
       },
       "totals": {
-        "views": 953082,
+        "views": 953561,
         "likes": 54100,
-        "followers": 3944
+        "followers": 3946
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520956,
+          "views": 520987,
           "likes": 34900,
           "followers": 2157,
           "viewsComplete": true,
@@ -477,7 +476,7 @@
         }
       },
       "totals": {
-        "views": 520989,
+        "views": 521020,
         "likes": 34900,
         "followers": 2158
       }
