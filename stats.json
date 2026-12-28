@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:48:04.625Z",
+  "updated": "2026-12-28T23:48:58.065Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -407,13 +407,12 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 953561,
-          "likes": 54100,
-          "followers": 2076,
+          "views": 954236,
+          "likes": 54200,
+          "followers": 2088,
           "viewsComplete": true,
           "videosTracked": 102,
-          "videosRefreshedThisRun": 11,
-          "stale": true
+          "videosRefreshedThisRun": 11
         },
         "rumble": {
           "views": null,
@@ -430,21 +429,20 @@
         }
       },
       "totals": {
-        "views": 953561,
-        "likes": 54100,
-        "followers": 3946
+        "views": 954236,
+        "likes": 54200,
+        "followers": 3958
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 520987,
+          "views": 521120,
           "likes": 34900,
           "followers": 2157,
           "viewsComplete": true,
           "videosTracked": 53,
-          "videosRefreshedThisRun": 11,
-          "stale": true
+          "videosRefreshedThisRun": 11
         },
         "youtube": {
           "views": 33,
@@ -478,7 +476,7 @@
         }
       },
       "totals": {
-        "views": 521020,
+        "views": 521153,
         "likes": 34900,
         "followers": 2158
       }
@@ -627,16 +625,16 @@
               "comments": 0
             },
             {
-              "id": "1389964106083051",
-              "views": 1402,
-              "likes": 8,
-              "comments": 1
-            },
-            {
               "id": "4548167802176999",
               "views": 752,
               "likes": 3,
               "comments": 0
+            },
+            {
+              "id": "1389964106083051",
+              "views": 1402,
+              "likes": 8,
+              "comments": 1
             }
           ],
           "videosTracked": 19,
