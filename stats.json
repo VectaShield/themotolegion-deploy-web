@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T23:51:33.466Z",
+  "updated": "2026-12-28T09:48:04.625Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
           "views": 1013504,
           "likes": 51500,
-          "followers": 9984,
+          "followers": 9981,
           "viewsComplete": true,
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
@@ -15,7 +15,7 @@
         },
         "youtube": {
           "views": 12347,
-          "aboutViews": 12346,
+          "aboutViews": 12347,
           "viewsFromVideos": 12347,
           "likes": 184,
           "likesComplete": true,
@@ -401,7 +401,7 @@
       "totals": {
         "views": 3194635,
         "likes": 88491,
-        "followers": 11253
+        "followers": 11250
       }
     },
     "freewillridez": {
@@ -491,11 +491,12 @@
           "followers": 2084,
           "viewsComplete": true,
           "videosTracked": 26,
-          "videosRefreshedThisRun": 13
+          "videosRefreshedThisRun": 13,
+          "stale": true
         },
         "youtube": {
           "views": 92341,
-          "aboutViews": 92340,
+          "aboutViews": 92341,
           "viewsFromVideos": 92341,
           "likes": 2355,
           "likesComplete": true,
@@ -612,7 +613,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 125396,
+          "views": 125398,
           "likes": 517,
           "comments": 76,
           "followers": null,
@@ -633,7 +634,7 @@
             },
             {
               "id": "4548167802176999",
-              "views": 750,
+              "views": 752,
               "likes": 3,
               "comments": 0
             }
@@ -903,7 +904,7 @@
         }
       },
       "totals": {
-        "views": 627223,
+        "views": 627225,
         "likes": 16803,
         "followers": 2440
       }
