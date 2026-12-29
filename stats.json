@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:48:58.065Z",
+  "updated": "2026-12-29T09:33:41.313Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,7 +11,8 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
           "views": 12347,
@@ -117,7 +118,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 1294484,
+          "views": 1294485,
           "likes": 15818,
           "comments": 0,
           "followers": null,
@@ -132,7 +133,7 @@
             },
             {
               "id": "1726369398639586",
-              "views": 11033,
+              "views": 11034,
               "likes": 61,
               "comments": null
             },
@@ -399,7 +400,7 @@
         }
       },
       "totals": {
-        "views": 3194635,
+        "views": 3194636,
         "likes": 88491,
         "followers": 11250
       }
@@ -407,9 +408,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 954236,
+          "views": 954392,
           "likes": 54200,
-          "followers": 2088,
+          "followers": 2092,
           "viewsComplete": true,
           "videosTracked": 102,
           "videosRefreshedThisRun": 11
@@ -429,9 +430,9 @@
         }
       },
       "totals": {
-        "views": 954236,
+        "views": 954392,
         "likes": 54200,
-        "followers": 3958
+        "followers": 3962
       }
     },
     "davinci": {
@@ -442,7 +443,8 @@
           "followers": 2157,
           "viewsComplete": true,
           "videosTracked": 53,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "youtube": {
           "views": 33,
@@ -484,18 +486,17 @@
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260612,
+          "views": 260648,
           "likes": 11100,
           "followers": 2084,
           "viewsComplete": true,
           "videosTracked": 26,
-          "videosRefreshedThisRun": 13,
-          "stale": true
+          "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 92341,
+          "views": 92344,
           "aboutViews": 92341,
-          "viewsFromVideos": 92341,
+          "viewsFromVideos": 92344,
           "likes": 2355,
           "likesComplete": true,
           "followers": 177,
@@ -508,7 +509,7 @@
             },
             {
               "id": "A7t4mtWW9yw",
-              "views": 387,
+              "views": 389,
               "likes": 8
             },
             {
@@ -598,7 +599,7 @@
             },
             {
               "id": "5TWgxkLyNUI",
-              "views": 776,
+              "views": 777,
               "likes": 29
             }
           ],
@@ -625,16 +626,16 @@
               "comments": 0
             },
             {
-              "id": "4548167802176999",
-              "views": 752,
-              "likes": 3,
-              "comments": 0
-            },
-            {
               "id": "1389964106083051",
               "views": 1402,
               "likes": 8,
               "comments": 1
+            },
+            {
+              "id": "4548167802176999",
+              "views": 752,
+              "likes": 3,
+              "comments": 0
             }
           ],
           "videosTracked": 19,
@@ -902,7 +903,7 @@
         }
       },
       "totals": {
-        "views": 627225,
+        "views": 627264,
         "likes": 16803,
         "followers": 2440
       }
