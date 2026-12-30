@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:12:01.949Z",
+  "updated": "2026-12-30T09:18:46.380Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -11,7 +11,8 @@
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700
+          "likesBaseline": 5700,
+          "stale": true
         },
         "youtube": {
           "views": 12347,
@@ -443,7 +444,8 @@
           "followers": 2158,
           "viewsComplete": true,
           "videosTracked": 53,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "youtube": {
           "views": 33,
@@ -612,7 +614,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 125398,
+          "views": 125399,
           "likes": 517,
           "comments": 76,
           "followers": null,
@@ -633,7 +635,7 @@
             },
             {
               "id": "4548167802176999",
-              "views": 752,
+              "views": 753,
               "likes": 3,
               "comments": 0
             }
@@ -903,7 +905,7 @@
         }
       },
       "totals": {
-        "views": 627264,
+        "views": 627265,
         "likes": 16803,
         "followers": 2440
       }
