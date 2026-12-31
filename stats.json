@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:46:16.356Z",
+  "updated": "2026-12-31T09:24:39.893Z",
   "creators": {
     "spartanh2": {
       "platforms": {
@@ -14,9 +14,9 @@
           "likesBaseline": 5700
         },
         "youtube": {
-          "views": 12347,
+          "views": 12348,
           "aboutViews": 12347,
-          "viewsFromVideos": 12347,
+          "viewsFromVideos": 12348,
           "likes": 184,
           "likesComplete": true,
           "followers": 15,
@@ -59,7 +59,7 @@
             },
             {
               "id": "UQ3nlWKrIIQ",
-              "views": 1580,
+              "views": 1581,
               "likes": 11
             },
             {
@@ -399,7 +399,7 @@
         }
       },
       "totals": {
-        "views": 3194740,
+        "views": 3194741,
         "likes": 88491,
         "followers": 11246
       }
@@ -412,7 +412,8 @@
           "followers": 2094,
           "viewsComplete": true,
           "videosTracked": 102,
-          "videosRefreshedThisRun": 11
+          "videosRefreshedThisRun": 11,
+          "stale": true
         },
         "rumble": {
           "views": null,
@@ -437,9 +438,9 @@
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 521267,
-          "likes": 34900,
-          "followers": 2159,
+          "views": 521303,
+          "likes": 35000,
+          "followers": 2158,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,17 +477,17 @@
         }
       },
       "totals": {
-        "views": 521300,
-        "likes": 34900,
-        "followers": 2160
+        "views": 521336,
+        "likes": 35000,
+        "followers": 2159
       }
     },
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260669,
+          "views": 260674,
           "likes": 11100,
-          "followers": 2085,
+          "followers": 2084,
           "viewsComplete": true,
           "videosTracked": 26,
           "videosRefreshedThisRun": 13
@@ -901,9 +902,9 @@
         }
       },
       "totals": {
-        "views": 627286,
+        "views": 627291,
         "likes": 16803,
-        "followers": 2441
+        "followers": 2440
       }
     }
   }
