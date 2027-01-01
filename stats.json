@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-31T20:55:16.677Z",
+  "updated": "2027-01-01T09:45:46.379Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
-          "views": 1013604,
+          "views": 1013605,
           "likes": 51500,
           "followers": 9977,
           "viewsComplete": true,
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
           "viewsBaseline": 116000,
-          "likesBaseline": 5700,
-          "stale": true
+          "likesBaseline": 5700
         },
         "youtube": {
           "views": 12348,
@@ -400,7 +399,7 @@
         }
       },
       "totals": {
-        "views": 3194741,
+        "views": 3194742,
         "likes": 88491,
         "followers": 11246
       }
@@ -408,9 +407,9 @@
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 955318,
+          "views": 955636,
           "likes": 54300,
-          "followers": 2097,
+          "followers": 2099,
           "viewsComplete": true,
           "videosTracked": 102,
           "videosRefreshedThisRun": 11
@@ -430,9 +429,9 @@
         }
       },
       "totals": {
-        "views": 955318,
+        "views": 955636,
         "likes": 54300,
-        "followers": 3967
+        "followers": 3969
       }
     },
     "davinci": {
@@ -495,9 +494,9 @@
           "stale": true
         },
         "youtube": {
-          "views": 92345,
-          "aboutViews": 92344,
-          "viewsFromVideos": 92345,
+          "views": 92346,
+          "aboutViews": 92346,
+          "viewsFromVideos": 92346,
           "likes": 2355,
           "likesComplete": true,
           "followers": 177,
@@ -540,7 +539,7 @@
             },
             {
               "id": "hkBFx29CXPI",
-              "views": 27063,
+              "views": 27064,
               "likes": 681
             },
             {
@@ -640,7 +639,8 @@
             }
           ],
           "videosTracked": 19,
-          "videosRefreshedThisRun": 3
+          "videosRefreshedThisRun": 3,
+          "stale": true
         },
         "instagram": {
           "views": 148874,
@@ -904,7 +904,7 @@
         }
       },
       "totals": {
-        "views": 627292,
+        "views": 627293,
         "likes": 16803,
         "followers": 2440
       }
