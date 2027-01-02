@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-02T09:07:33.549Z",
+  "updated": "2027-01-02T19:26:00.388Z",
   "creators": {
     "spartanh2": {
       "platforms": {
         "tiktok": {
           "views": 1013606,
           "likes": 51500,
-          "followers": 9973,
+          "followers": 9972,
           "viewsComplete": true,
           "videosTracked": 23,
           "videosRefreshedThisRun": 10,
@@ -401,15 +401,15 @@
       "totals": {
         "views": 3194748,
         "likes": 88491,
-        "followers": 11242
+        "followers": 11241
       }
     },
     "freewillridez": {
       "platforms": {
         "tiktok": {
-          "views": 955954,
+          "views": 956095,
           "likes": 54300,
-          "followers": 2099,
+          "followers": 2104,
           "viewsComplete": true,
           "videosTracked": 102,
           "videosRefreshedThisRun": 11
@@ -424,22 +424,22 @@
           "views": null,
           "likes": null,
           "viewsUnavailable": "Personal profile: reels/videos not crawlable without auth; only the follower count is public",
-          "followers": 1871,
+          "followers": 1870,
           "reels": []
         }
       },
       "totals": {
-        "views": 955954,
+        "views": 956095,
         "likes": 54300,
-        "followers": 3970
+        "followers": 3974
       }
     },
     "davinci": {
       "platforms": {
         "tiktok": {
-          "views": 521438,
+          "views": 521484,
           "likes": 35000,
-          "followers": 2163,
+          "followers": 2165,
           "viewsComplete": true,
           "videosTracked": 53,
           "videosRefreshedThisRun": 11
@@ -476,25 +476,25 @@
         }
       },
       "totals": {
-        "views": 521471,
+        "views": 521517,
         "likes": 35000,
-        "followers": 2164
+        "followers": 2166
       }
     },
     "zhwho": {
       "platforms": {
         "tiktok": {
-          "views": 260691,
+          "views": 260694,
           "likes": 11100,
-          "followers": 2083,
+          "followers": 2081,
           "viewsComplete": true,
           "videosTracked": 26,
           "videosRefreshedThisRun": 13
         },
         "youtube": {
-          "views": 92346,
+          "views": 92348,
           "aboutViews": 92346,
-          "viewsFromVideos": 92346,
+          "viewsFromVideos": 92348,
           "likes": 2355,
           "likesComplete": true,
           "followers": 177,
@@ -502,12 +502,12 @@
           "videos": [
             {
               "id": "hXdGWs2lvhs",
-              "views": 133,
+              "views": 134,
               "likes": 1
             },
             {
               "id": "A7t4mtWW9yw",
-              "views": 389,
+              "views": 390,
               "likes": 8
             },
             {
@@ -610,7 +610,7 @@
           "unavailable": "Cloudflare challenge blocks anonymous requests; needs a creator API key or session"
         },
         "facebook": {
-          "views": 125399,
+          "views": 125401,
           "likes": 517,
           "comments": 76,
           "followers": null,
@@ -631,7 +631,7 @@
             },
             {
               "id": "4548167802176999",
-              "views": 753,
+              "views": 755,
               "likes": 3,
               "comments": 0
             }
@@ -901,9 +901,9 @@
         }
       },
       "totals": {
-        "views": 627310,
+        "views": 627317,
         "likes": 16803,
-        "followers": 2439
+        "followers": 2437
       }
     }
   }
